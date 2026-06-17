@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "quocchungthan",
+    "email": "quocchungthan@gmail.com"
+  },
+  "records": {
+    "A": ["REPLACE_WITH_YOUR_VPS_IP"],
+    "CAA": [{"flags": 0, "tag": "issue", "value": "letsencrypt.org"}]
+  },
+  "proxied": false
+}
